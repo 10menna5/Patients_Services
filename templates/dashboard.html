@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Dashboard</h2>
+
+    <button onclick="go('/add-patient')">Add New Patient</button>
+    <button onclick="go('/add-vitals')">Add Vital Signs</button>
+    <button onclick="go('/patients-list')">Patients List</button>
+    <button onclick="go('/vitals-list')">Patient Vital Signs</button>
+
+    <button class="logout" onclick="logout()">Logout</button>
+</div>
+
+<script>
+function go(path) {
+    window.location.href = path;
+}
+function logout() {
+    localStorage.removeItem("user");
+    window.location.href = "/";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,14 @@
+<div class="container">
+    <h2>Patients</h2>
+    <ul id="patients"></ul>
+
+    <button onclick="goBack()">Back</button>
+</div>
+
+<script src="/static/js/patients.js"></script>
+<script>
+function goBack() {
+    window.location.href = "/dashboard";
+}
+loadPatients();
+</script>
